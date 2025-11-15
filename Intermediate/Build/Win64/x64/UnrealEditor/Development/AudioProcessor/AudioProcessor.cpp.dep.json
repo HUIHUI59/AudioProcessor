@@ -1,0 +1,14 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\1_unrealprj\\gdlgvrgame\\plugins\\audioprocessor\\source\\audioprocessor\\private\\audioprocessor.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\1_unrealprj\\gdlgvrgame\\intermediate\\build\\win64\\x64\\gdlgvrgameeditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.inclorderunreal5_3.h.pch",
+        "Includes": [
+            "c:\\1_unrealprj\\gdlgvrgame\\plugins\\audioprocessor\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\audioprocessor\\definitions.audioprocessor.h",
+            "c:\\1_unrealprj\\gdlgvrgame\\plugins\\audioprocessor\\source\\audioprocessor\\public\\audioprocessor.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

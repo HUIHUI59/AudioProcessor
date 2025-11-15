@@ -1,0 +1,26 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\1_unrealprj\\gdlgvrgame\\plugins\\audioprocessor\\source\\audioprocessor\\private\\audioprocessorbplibrary.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\1_unrealprj\\gdlgvrgame\\intermediate\\build\\win64\\x64\\gdlgvrgameeditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.inclorderunreal5_3.h.pch",
+        "Includes": [
+            "c:\\1_unrealprj\\gdlgvrgame\\plugins\\audioprocessor\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\audioprocessor\\definitions.audioprocessor.h",
+            "c:\\1_unrealprj\\gdlgvrgame\\plugins\\audioprocessor\\source\\audioprocessor\\public\\audioprocessorbplibrary.h",
+            "c:\\1_unrealprj\\gdlgvrgame\\plugins\\audioprocessor\\intermediate\\build\\win64\\unrealeditor\\inc\\audioprocessor\\uht\\audioprocessorbplibrary.generated.h",
+            "c:\\1_unrealprj\\gdlgvrgame\\plugins\\audioprocessor\\source\\audioprocessor\\public\\audioprocessorasr.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\engine\\classes\\kismet\\blueprintasyncactionbase.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\blueprintasyncactionbase.generated.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\online\\websockets\\public\\websocketsmodule.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\online\\websockets\\public\\iwebsocket.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\audiocapturecore\\public\\audiocapturecore.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\audiocapturecore\\public\\audiocapturedeviceinterface.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\signalprocessing\\public\\dsp\\delay.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\signalprocessing\\public\\dsp\\envelopefollower.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\signalprocessing\\public\\dsp\\floatarraymath.h",
+            "c:\\1_unrealprj\\gdlgvrgame\\plugins\\audioprocessor\\intermediate\\build\\win64\\unrealeditor\\inc\\audioprocessor\\uht\\audioprocessorasr.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

@@ -1,0 +1,14 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.AudioProcessor.cpp.obj": [
+			"AudioProcessor.init.gen.cpp.obj",
+			"AudioProcessorASR.gen.cpp.obj",
+			"AudioProcessorTTS.gen.cpp.obj",
+			"PerModuleInline.gen.cpp.obj",
+			"AudioProcessor.cpp.obj",
+			"AudioProcessorASR.cpp.obj",
+			"AudioProcessorTTS.cpp.obj"
+		]
+	}
+}

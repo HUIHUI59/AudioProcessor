@@ -1,0 +1,15 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UnrealEditor-AudioProcessor.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"C:/1_UnrealPrj/gdlgVrGame/Intermediate/Build/Win64/x64/gdlgVrGameEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.InclOrderUnreal5_3.h.obj"
+"C:/1_UnrealPrj/gdlgVrGame/Plugins/AudioProcessor/Intermediate/Build/Win64/x64/UnrealEditor/Development/AudioProcessor/Module.AudioProcessor.cpp.obj"
+"C:/1_UnrealPrj/gdlgVrGame/Plugins/AudioProcessor/Intermediate/Build/Win64/x64/UnrealEditor/Development/AudioProcessor/AudioProcessor.cpp.obj"
+"C:/1_UnrealPrj/gdlgVrGame/Plugins/AudioProcessor/Intermediate/Build/Win64/x64/UnrealEditor/Development/AudioProcessor/AudioProcessorASR.cpp.obj"
+"C:/1_UnrealPrj/gdlgVrGame/Plugins/AudioProcessor/Intermediate/Build/Win64/x64/UnrealEditor/Development/AudioProcessor/AudioProcessorTTS.cpp.obj"
+"C:/1_UnrealPrj/gdlgVrGame/Plugins/AudioProcessor/Intermediate/Build/Win64/x64/UnrealEditor/Development/AudioProcessor/Default.rc2.res"
+/OUT:"C:/1_UnrealPrj/gdlgVrGame/Plugins/AudioProcessor/Intermediate/Build/Win64/x64/UnrealEditor/Development/AudioProcessor/UnrealEditor-AudioProcessor.lib"
